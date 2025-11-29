@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ananya Jha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="wrapper">
+      <div class="brand">Ananya Jha</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+   
+    <section id="home" class="hero">
+      <div class="wrapper hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="title">Ananya Jha</h1>
+          <p class="subtitle">
+            Student developer from <strong>Madhubani, Bihar</strong>.
+            I enjoy building clean and responsive UIs with HTML, modern CSS and basic Python.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="profile"></div>
+          <ul class="facts">
+            <li>10th: <strong>88%</strong></li>
+            <li>12th: <strong>90%</strong></li>
+            <li>Interest: <strong>AI & ML</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="about" class="section">
+      <div class="wrapper">
+        <h2 class="section-title">About</h2>
+        <p>
+          I love learning by making small projects. I focus on semantic HTML, clean CSS layouts,
+          and improving step-by-step. My goal is to write readable code and ship simple, useful interfaces.
+        </p>
+      </div>
+    </section>
+
+   
+    <section id="skills" class="section">
+      <div class="wrapper">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>HTML</h3>
+            <p>Semantic tags, forms, tables, and structure.</p>
+            <div class="bar"><span style="width: 90%"></span></div>
+            <small>Confidence: 90%</small>
+          </article>
+
+          <article class="card">
+            <h3>CSS</h3>
+            <p>Flexbox, Grid, media queries, simple animations.</p>
+            <div class="bar"><span style="width: 75%"></span></div>
+            <small>Confidence: 75%</small>
+          </article>
+
+          <article class="card">
+            <h3>Python</h3>
+            <p>Basics: variables, loops, functions; small scripts.</p>
+            <div class="bar"><span style="width: 60%"></span></div>
+            <small>Confidence: 60%</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="section">
+      <div class="wrapper">
+        <h2 class="section-title">Projects</h2>
+        <div class="cards projects">
+          <article class="card soft">
+            <h3>Portfolio Page</h3>
+            <p>Single-page responsive website with sticky nav and skill cards.</p>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="card soft">
+            <h3>Console Quiz</h3>
+            <p>Prompt-based quiz that counts score and shows results.</p>
+            <ul class="tags">
+              <li>Python</li><li>Logic</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="section">
+      <div class="wrapper contact-grid">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p><strong>Email:</strong> <a href="mailto:ananya@example.com">ananyajha1175@gmail.com</a></p>
+          <p><strong>Location:</strong> madhubani, Bihar</p>
+          <p><strong>GitHub:</strong> <a target="_blank" rel="noopener" href="https://github.com/">github.com/</a></p>
+        </div>
+        <form class="card form" aria-label="Contact form">
+          <label>Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>Email
+            <input type="email" placeholder="name@example.com" required />
+          </label>
+          <label>Message
+            <textarea placeholder="Write your message..." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>© <span id="year"></span> Ananya Jha — All rights reserved.</p>
+      <a class="to-top" href="#top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
